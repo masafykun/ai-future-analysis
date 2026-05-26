@@ -1,1 +1,6 @@
 .DS_Store
+
+# Claude Code (AI agent local context — never publish)
+CLAUDE.md
+BUILD_LOG.md
+.claude/
